@@ -1,0 +1,18 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.maximasoft.kadrokur",
+      "sha256_cert_fingerprints": [
+        "8D:42:15:E2:00:6D:B1:0F:EC:07:F0:65:DF:7E:D0:26:2B:C6:09:F0:EE:AF:DB:EB:46:ED:C2:F2:73:DD:70:44",
+        "8D:4D:06:01:6D:AA:F8:18:C7:7A:1D:44:7B:87:9A:AD:04:0B:9D:5B:7D:71:4E:E0:17:E4:A6:29:9D:F1:56:60",
+        "9B:19:C0:39:08:22:40:FE:6A:7D:3B:27:0E:F9:D8:10:92:FE:F6:91:83:F0:81:D0:44:1E:F9:86:4C:F0:CE:41",
+        "F4:7C:6C:B4:7B:68:68:6A:BC:B4:07:B2:8D:5B:16:81:F6:35:C1:C6:BB:A0:6D:BE:71:D2:70:BF:6E:9F:4F:14",
+        "86:C4:4A:E7:6C:2C:44:64:63:DD:C3:23:A8:92:91:29:C1:8A:CF:19:7D:F7:21:CD:8C:3B:13:64:C9:41:1A:30"
+      ]
+    }
+  }
+]
